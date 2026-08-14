@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microbiome Lab Report Interpreter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="mli-wrap">
+
+    <div class="mli-meta mli-mono">
+      <span>Sample ID · GM-2026-0841</span>
+      <span>Collected · 03 Aug 2026</span>
+      <span>Method · 16S rRNA sequencing</span>
+    </div>
+    <div class="mli-title mli-display">Your gut, in plain language</div>
+    <div class="mli-sub">We translated the lab jargon into what's actually going on — and what to eat because of it.</div>
+
+    <div class="mli-hero">
+      <div class="mli-ringbox">
+        <svg viewBox="0 0 200 200" width="220" height="220" role="img" aria-label="Ring chart of gut bacteria phyla proportions">
+          <circle cx="100" cy="100" r="84" fill="none" stroke="var(--c-line)" stroke-width="20"></circle>
+          <g id="ring-group" transform="rotate(-90 100 100)"></g>
+          <g id="center-text">
+            <text id="ct-label" x="100" y="92" text-anchor="middle" class="mli-center-label">Diversity</text>
+            <text id="ct-value" x="100" y="122" text-anchor="middle" class="mli-center-value">3.1</text>
+            <text id="ct-status" x="100" y="142" text-anchor="middle" class="mli-center-status">Moderate · Shannon index</text>
+          </g>
+        </svg>
+      </div>
+      <div class="mli-legend" id="legend" role="group" aria-label="Bacteria phyla breakdown"></div>
+    </div>
+
+    <div class="mli-findings-wrap">
+      <div class="mli-section-title">What your results mean</div>
+      <div class="mli-section-sub">Ordered by how much attention each finding needs.</div>
+      <div class="mli-findings" id="findings"></div>
+    </div>
+
+    <div class="mli-grocery">
+      <div class="mli-section-title">Your grocery list</div>
+      <div class="mli-section-sub">Built from your findings above — check items off as you shop.</div>
+      <div class="mli-progress-row">
+        <span class="mli-mono mli-progress-text" id="progress-count">0 / 16</span>
+        <div class="mli-progress-track"><div class="mli-progress-fill" id="progress-fill" style="width:0%"></div></div>
+        <span class="mli-mono mli-progress-text">picked up</span>
+      </div>
+      <div class="mli-cat-grid" id="grocery"></div>
+    </div>
+
+    <div class="mli-meals">
+      <div class="mli-section-title">Try this today</div>
+      <div class="mli-section-sub">One simple swap per meal, built from what your gut needs most right now.</div>
+      <div class="mli-meal-grid" id="meals"></div>
+    </div>
+
+    <div class="mli-foot">
+      This is a plain-language guide to your own report, not a diagnosis or treatment plan. Share the full report with a clinician or registered dietitian before making major dietary changes.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
